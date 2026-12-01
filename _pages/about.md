@@ -18,6 +18,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+<!-- Portrait strip: entries in _data/photos.yml, files in assets/img/photos/ -->
+
+<div class="bv-photos" role="group" aria-label="Photographs of Brent Vine, {{ site.data.photos.first.label }} to {{ site.data.photos.last.label }}">
+{% for p in site.data.photos %}
+<a class="bv-photo" href="{{ '/assets/img/photos/bv-' | append: p.slug | append: '.jpg' | relative_url }}" data-photo data-caption="Brent Vine, {{ p.label }}"><img src="{{ '/assets/img/photos/bv-' | append: p.slug | append: '-thumb.jpg' | relative_url }}" alt="Brent Vine, {{ p.label }}" width="640" height="800" loading="eager"><span class="bv-photo-year">{{ p.label }}</span></a>
+{% endfor %}
+</div>
+
 See the [publications](/publications/) page for a full list of books, articles, reviews and edited volumes, and the [talks](/talks/) page for conference papers and invited lectures since 1979.
 
 <!-- Recently published: publication items from _news/ with a year label (forthcoming and in-press items are left out) -->
@@ -32,3 +40,5 @@ See the [publications](/publications/) page for a full list of books, articles, 
 </ul>
 
 Forthcoming work and recent talks are listed under [news](/news/).
+
+<script src="{{ '/assets/js/photo-strip.js' | relative_url | bust_file_cache }}"></script>

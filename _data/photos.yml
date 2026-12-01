@@ -1,0 +1,17 @@
+# Portrait strip on the about page (_pages/about.md), oldest first.
+# Each entry has two files in assets/img/photos/: bv-<slug>-thumb.jpg (4:5 crop
+# shown in the strip) and bv-<slug>.jpg (the whole photo, shown on click).
+- slug: "1959"
+  label: "ca. 1959"
+- slug: "1969"
+  label: "1969"
+- slug: "1994"
+  label: "ca. 1994"
+- slug: "2012"
+  label: "2012"
+- slug: "2020"
+  label: "2020"
+- slug: "2023"
+  label: "2023"
+- slug: "2025"
+  label: "2025"
