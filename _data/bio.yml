@@ -1,0 +1,41 @@
+# Educational background and appointments on the about page (_pages/about.md).
+# Text follows the c.v. bio supplied by Brent Vine (December 2026). HTML is allowed.
+# A label is the left-hand year column; use <br> to break it over several lines.
+education:
+  - html: "Phillips Exeter Academy, Classical Diploma (1969)"
+  - html: "Harvard College, A.B. 1973 (<em>magna cum laude</em> with highest honors), major in Classics (Phi Beta Kappa)"
+  - html: "Harvard University, Department of Linguistics: A.M. 1975, Ph.D. 1982 (special field: Indo-European Linguistics; minor field: phonology)"
+    sub:
+      - "dissertation: <em>Indo-European Verbal Formations in &#42;-d-</em>"
+      - "[advisers: Professors Jochem Schindler and Calvert Watkins]"
+
+appointments:
+  - label: "1974-1980"
+    html: "Teaching Fellow in Linguistics and General Education, Harvard University (Dept. of Linguistics)"
+  - label: "1981-1982"
+    html: "Visiting Instructor in Greek, Latin and Hebrew, Texas Tech University (Dept. of Classical and Romance Languages)"
+  - label: "1982-1983"
+    html: "Secretary to the Estate of Roman Jakobson, Massachusetts Institute of Technology"
+  - label: "1983"
+    html: "Instructor in Linguistics, Harvard Summer Session"
+  - label: "1983-1986"
+    html: "Instructor in Classics, Phillips Academy (Andover, MA)"
+  - label: "1986-1991"
+    html: "Assistant Professor of Classics, Yale University"
+  - label: "1991-1994"
+    html: "Assistant Professor of Classics, Princeton University"
+  - label: "1994-1995"
+    html: "Associate Professor of Classics, Princeton University"
+  - label: "1995-1998"
+    html: "Associate Professor of Classics, University of California, Los Angeles"
+  - label: "1997-2004 and<br>2015-2023"
+    html: "Chair, Program in Indo-European Studies, University of California, Los Angeles"
+  - label: "1998-2023"
+    html: "Professor of Classics [and Indo-European Studies, 2013-], University of California, Los Angeles"
+  - label: "2023-"
+    html: "Distinguished Research Professor Emeritus, University of California, Los Angeles"
+
+# Set apart from the main sequence in the c.v.
+visiting:
+  - label: "2007-2008,<br>2011-2012,<br>2016"
+    html: "Visiting Professor of Linguistics, Kyoto University"

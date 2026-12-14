@@ -26,6 +26,30 @@ latest_posts:
 {% endfor %}
 </div>
 
+<!-- Educational background and appointments: entries in _data/bio.yml -->
+
+<h2>Educational background</h2>
+
+<ul class="cv-list bv-bio">
+{% for e in site.data.bio.education %}
+<li class="cv-entry cv-entry-plain"><div>{{ e.html }}{% if e.sub %}<ul class="cv-sub">{% for s in e.sub %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}</div></li>
+{% endfor %}
+</ul>
+
+<h2>Appointments</h2>
+
+<ul class="cv-list bv-bio">
+{% for a in site.data.bio.appointments %}
+<li class="cv-entry cv-entry-wide"><div class="cv-label">{{ a.label }}</div><div>{{ a.html }}</div></li>
+{% endfor %}
+</ul>
+
+<ul class="cv-list bv-bio bv-bio-apart">
+{% for a in site.data.bio.visiting %}
+<li class="cv-entry cv-entry-wide"><div class="cv-label">{{ a.label }}</div><div>{{ a.html }}</div></li>
+{% endfor %}
+</ul>
+
 See the [publications](/publications/) page for a full list of books, articles, reviews and edited volumes, and the [talks](/talks/) page for conference papers and invited lectures since 1979.
 
 <!-- Recently published: publication items from _news/ with a year label (forthcoming and in-press items are left out) -->

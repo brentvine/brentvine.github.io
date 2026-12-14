@@ -106,6 +106,25 @@ h6,
   border-bottom: 1px solid var(--global-divider-color);
 }
 
+// Entry without a year column (educational background on the about page)
+.cv-entry-plain {
+  grid-template-columns: 1fr;
+}
+
+// Entry whose year column holds labels such as "1997-2004 and"
+.cv-entry-wide {
+  grid-template-columns: 8rem 1fr;
+}
+
+// Educational background and appointments on the about page (_data/bio.yml)
+.bv-bio {
+  margin-bottom: 2rem;
+}
+
+.bv-bio-apart {
+  margin-top: -1rem;
+}
+
 .cv-label {
   font-weight: 600;
   color: var(--global-theme-color);
