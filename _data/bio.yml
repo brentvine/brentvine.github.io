@@ -1,10 +1,18 @@
 # Educational background and appointments on the about page (_pages/about.md).
 # Text follows the c.v. bio supplied by Brent Vine (December 2026). HTML is allowed.
 # A label is the left-hand year column; use <br> to break it over several lines.
+# In the c.v. the degree years stand in the text ("A.B. 1973", "A.M. 1975, Ph.D. 1982");
+# here they are moved to the year column, and the two Harvard University degrees
+# have a row each.
 education:
-  - html: "Phillips Exeter Academy, Classical Diploma (1969)"
-  - html: "Harvard College, A.B. 1973 (<em>magna cum laude</em> with highest honors), major in Classics (Phi Beta Kappa)"
-  - html: "Harvard University, Department of Linguistics: A.M. 1975, Ph.D. 1982 (special field: Indo-European Linguistics; minor field: phonology)"
+  - label: "1969"
+    html: "Phillips Exeter Academy, Classical Diploma"
+  - label: "1973"
+    html: "Harvard College, A.B. (<em>magna cum laude</em> with highest honors), major in Classics (Phi Beta Kappa)"
+  - label: "1975"
+    html: "Harvard University, Department of Linguistics: A.M."
+  - label: "1982"
+    html: "Harvard University, Department of Linguistics: Ph.D. (special field: Indo-European Linguistics; minor field: phonology)"
     sub:
       - "dissertation: <em>Indo-European Verbal Formations in &#42;-d-</em>"
       - "[advisers: Professors Jochem Schindler and Calvert Watkins]"

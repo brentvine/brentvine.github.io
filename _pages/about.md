@@ -32,7 +32,7 @@ latest_posts:
 
 <ul class="cv-list bv-bio">
 {% for e in site.data.bio.education %}
-<li class="cv-entry cv-entry-plain"><div>{{ e.html }}{% if e.sub %}<ul class="cv-sub">{% for s in e.sub %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}</div></li>
+<li class="cv-entry cv-entry-wide"><div class="cv-label">{{ e.label }}</div><div>{{ e.html }}{% if e.sub %}<ul class="cv-sub">{% for s in e.sub %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}</div></li>
 {% endfor %}
 </ul>
 
