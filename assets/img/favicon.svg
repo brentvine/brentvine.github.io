@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35.87 219.83 502 502">
+  <defs>
+    <radialGradient id="badge" cx="286.87" cy="470.83" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset=".24" stop-color="#009e60" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#365f3c"/>
+    </radialGradient>
+  </defs>
+  <circle cx="286.87" cy="470.83" r="250" fill="#ecf3da" stroke="#1d1d1b" stroke-miterlimit="10"/>
+  <circle cx="286.87" cy="470.83" r="240" fill="url(#badge)" opacity=".5"/>
+  <path fill="#ecf3da" d="M222.68 580.4Q262.54 530.84 302.91 464.43Q336.93 409.01 377.3 334.06Q381.11 326.98 385.43 326.98Q391.27 326.98 391.27 331.38Q391.27 334.31 388.22 342.61Q359.53 420.98 328.3 476.89Q284.12 557.21 255.43 598.96Q242.73 617.51 235.62 623.37Q228.26 629.47 219.63 629.47Q210.49 629.47 203.38 622.39Q198.81 618 187.38 601.89Q171.64 579.67 132.79 515.46Q124.92 502.76 124.92 497.88Q124.92 491.78 134.82 479.81Q145.49 468.83 150.31 468.83Q156.41 468.83 163.01 479.81Q198.81 545.98 222.68 580.4Z"/>
+</svg>
